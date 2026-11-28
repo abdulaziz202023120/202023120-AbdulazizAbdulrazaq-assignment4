@@ -208,7 +208,7 @@ What I actually tested:
 | Screen widths 320, 375, 768, 1024, 1440, 1920 px | automated check for horizontal scrolling | none at any width |
 | Phone layout (390 px) | screenshots, including the open menu and quick search | readable, no overlap |
 | Light and dark theme | screenshots | both readable; contrast checked by Lighthouse (accessibility 100) |
-| Real Edge on Windows | opened the published GitHub Pages site and used it | see the final check in the AI usage report |
+| Real Chrome on Windows | opened the published GitHub Pages site and used it | works: offline copy registered, GitHub data loads, quick search opens, no console errors (log entry A10 in the AI usage report) |
 | Firefox and Safari engines | **not run**: the test machine could not download them | supported by the standards used above; to be checked on a real device |
 
 ## 7. Testing performed

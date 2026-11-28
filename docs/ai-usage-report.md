@@ -42,6 +42,7 @@ I did not use Copilot, Cursor, ChatGPT or any other AI tool for this assignment.
 | A07 | Claude | 2026-11-28 | Slides | `presentation/slides.pdf` | Reviewed every slide for accuracy against the real results; screenshots on the slides are of the real site. |
 | A08 | Claude | 2026-11-28 | Narration script for the video | (inside the video) | Read the script; it says only what is true about my work, my tests and my limits. |
 | A09 | Claude with Kokoro text-to-speech, FFmpeg, Playwright | 2026-11-28 | Narrated video: screen recording of the site, slides and voice-over | `presentation/demo-video.mp4` | Watched the video; it is 5 to 7 minutes. The demo was recorded on a local copy of the site, using a saved copy of my real repository list, because the recording machine could not call the GitHub API. The voice is text to speech, not my own. |
+| A10 | Claude with Claude in Chrome | 2026-11-28 | Final check of the published site in my real Chrome browser after the upload | live GitHub Pages site | Service worker registered, manifest and icon load (HTTP 200), unknown address returns the 404 page, my 4 real repositories load from the GitHub API, Ctrl+K opens quick search and finds "Code on GitHub", no console errors. Firefox and Safari were not tested. |
 
 The AI evidence (the full, unedited conversation and the versions the AI produced before my edits) is
 in `202023120-AbdulazizAbdulrazaq-assignment4-ai-evidence.zip`, submitted on Blackboard and not
